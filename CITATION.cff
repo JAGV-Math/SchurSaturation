@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this verification package, please cite the associated paper."
+title: "Reproducibility scripts for Schur saturation and the Clifford ceiling in qudit CSS codes"
+authors:
+  - family-names: "Guzman-Vega"
+    given-names: "Jose Alberto"
+  - family-names: "Jimenez-Cervantes"
+    given-names: "Juan Carlos"
+  - family-names: "Sarmiento-Rosales"
+    given-names: "Eliseo"
+version: "1.0.0"
+date-released: "2026-05-24"

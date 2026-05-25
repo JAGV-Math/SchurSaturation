@@ -1,0 +1,33 @@
+Reproducible verification for the qudit HGP code [[58,16,3]]_5
+Base field: F_5
+
+Base parity-check matrix H:
+[1 0 0 1 1 0 1]
+[0 1 0 1 0 1 1]
+[0 0 1 0 1 1 1]
+
+classical rank(H) = 3
+classical ker(H) dimension = 4
+classical minimum distance = 3
+classical first min-distance example support, values = ([1, 2, 5], [4, 4, 1])
+
+HX shape = (21, 58)
+HZ shape = (21, 58)
+nonzero entries in HX HZ^T mod 5 = 0
+rank(HX) = 21
+rank(HZ) = 21
+n = 58
+k = n - rank(HX) - rank(HZ) = 16
+dim ker(HZ) = 37
+
+dim((ker HZ)*(ker HZ)) by pairwise Schur products = 58
+rank-one symmetric column criterion rank = 58
+
+Exhaustive search of logical operators up to weight 3:
+X-side counts by weight = {1: 0, 2: 0, 3: 168}
+Z-side counts by weight = {1: 0, 2: 0, 3: 168}
+first X-side weight-3 example support, values = ([0, 1, 3], [1, 1, 4])
+first Z-side weight-3 example support, values = ([0, 7, 21], [1, 1, 4])
+
+Conclusion: d_Q = 3.
+Conclusion: (ker HZ)*(ker HZ) = F_5^58.

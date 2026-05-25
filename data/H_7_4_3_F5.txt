@@ -1,0 +1,5 @@
+# Base parity-check matrix H over F_5 used to build the hypergraph-product code.
+# H has size 3 x 7 and defines a classical [7,4,3]_5 code.
+1 0 0 1 1 0 1
+0 1 0 1 0 1 1
+0 0 1 0 1 1 1
